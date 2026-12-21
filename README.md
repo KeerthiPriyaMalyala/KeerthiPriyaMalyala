@@ -165,7 +165,7 @@ A civic technology platform designed to make public grievance management more in
 ## ✦ Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/KeerthiPriyaMalyala/KeerthiPriyaMalyala.github.io/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/KeerthiPriyaMalyala/KeerthiPriyaMalyala.github.io/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
 ---

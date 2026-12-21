@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:25104A,70:4C1D95,100:0891B2&height=220&section=header&text=Keerthi%20Priya%20Malyala&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Building%20ideas%20into%20impactful%20software&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
@@ -69,7 +69,7 @@ From developing full-stack applications to experimenting with machine learning, 
 ### AI, Machine Learning & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=flask,fastapi&theme=dark" />
 </p>
 
 <p>
@@ -171,16 +171,6 @@ A civic technology platform designed to make public grievance management more in
 <div align="center">
 
 I'm always open to connecting with developers, collaborating on interesting projects, and exploring opportunities to build meaningful technology.
-
-<a href="mailto:keerthipriyamalyalas@gmail.com">
-<img src="https://img.shields.io/badge/Let's_Talk-Email-9B8CFF?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/KeerthiPriyaMalyala">
-<img src="https://img.shields.io/badge/GitHub-KeerthiPriyaMalyala-181717?style=flat-square&logo=github" />
-</a>
 
 <br/><br/>
 

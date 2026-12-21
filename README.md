@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:25104A,70:4C1D95,100:0891B2&height=220&section=header&text=Keerthi%20Priya%20Malyala&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Building%20ideas%20into%20impactful%20software&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;Full-Stack+%26+AI%2FML+Developer;930%2B+DSA+Problems+Solved;Turning+complex+problems+into+clean+solutions;Always+learning.+Always+building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;Full-Stack+%26+AI%2FML+Developer;1000%2B+DSA+Problems+Solved;Turning+complex+problems+into+clean+solutions;Always+learning.+Always+building" alt="Typing SVG" />
 </a>
 
 <br/>

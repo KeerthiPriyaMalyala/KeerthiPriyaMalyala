@@ -25,7 +25,6 @@ education: B.Tech in Computer Science & Engineering
 institution: Institute of Aeronautical Engineering, Hyderabad
 graduation: 2028
 cgpa: 9.49/10
-department_rank: 4
 
 interests:
   - Software Engineering
@@ -35,19 +34,19 @@ interests:
   - Generative AI & Agentic AI
 
 currently_focused_on:
-  - Building scalable software
+  - Competitive coding
   - Strengthening problem-solving skills
-  - Exploring intelligent applications
+  - Building intelligent applications
 ```
 
 I'm a Computer Science undergraduate who enjoys engineering solutions that bring together **strong problem-solving, thoughtful design, and practical innovation**.
 
 From developing full-stack applications to experimenting with machine learning, I love taking ideas beyond prototypes and turning them into working products.
 
-- 💻 Solved **930+ problems** across LeetCode and GeeksforGeeks.
-- 🏆 National-level hackathon winner.
+- 💻 Solved **1000+ problems** across LeetCode and GeeksforGeeks.
+- 🏆 National-level hackathon runner.
 - 🎓 Infosys STEM Stars Scholarship recipient.
-- 👩‍🏫 Python Tutor at Preply — **50+ teaching and live-coding hours**.
+- 👩‍🏫 Python Tutor at Preply.
 - 🚀 Interested in building impactful products at the intersection of software and AI.
 
 ---
@@ -68,9 +67,7 @@ From developing full-stack applications to experimenting with machine learning, 
 
 ### AI, Machine Learning & Data
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,fastapi&theme=dark" />
-</p>
+
 
 <p>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
@@ -128,12 +125,12 @@ A civic technology platform designed to make public grievance management more in
 
 | Achievement | Highlight |
 |---|---|
-| Academics | CGPA 9.49/10 · Department Rank 4 |
-| Problem Solving | 930+ LeetCode & GeeksforGeeks problems |
-| Hackathons | National-level winner · 2 hackathon participations |
-| Scholarship | Infosys STEM Stars Scholarship |
+| Academics | CGPA 9.49/10 |
+| Problem Solving | 1000+ LeetCode & GeeksforGeeks problems |
+| Hackathons | National-level runner · 4 hackathon participations |
+| Scholarship | Infosys STEM Stars Scholar |
 | Technical Presentation | 2nd Prize — Inter-college competition |
-| Teaching | Python Tutor at Preply · 50+ hours |
+| Teaching | Python Tutor at Preply |
 
 ---
 
@@ -178,7 +175,7 @@ I'm always open to connecting with developers, collaborating on interesting proj
 
 <br/><br/>
 
-**"Stay curious. Build boldly. Make every line of code count."**
+**"Stay curious. Make every line of code count."**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,35:4C1D95,70:25104A,100:09090F&height=110&section=footer" width="100%" />
 
